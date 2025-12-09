@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HOME</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background-color: #D3E1EC;
+            color: #4a4a4a;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            background-color: #6a9dcc;
+            color: white;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        nav a:hover {
+            background-color: rgba(255, 255, 255, 0.3);
+        }
+
+        .portfolio-section {
+            position: relative;
+            height: 100vh;
+            background-size: cover;
+            background-position: center; 
+            background-repeat: no-repeat; 
+            color: #4a4a4a;
+            text-align: center;
+            padding-top: 100px; 
+            padding-bottom: 0px;
+        }
+
+        .portfolio-section .content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .portfolio-section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .portfolio-section li {
+            font-size: 18px;
+            margin: 5px 0;
+        }
+
+        footer {
+            padding: 10px;
+            background-color: #39535d;
+            color: white;
+            text-align: center;
+            border-top: 2px solid white;
+        }
+
+        table img {
+            border: 5px solid #091d33;
+            border-radius: 10px;
+            margin: 0 20px;
+            transition: transform 0.3s;
+        }
+
+        table img:hover {
+            transform: scale(1.1);
+        }
+
+        .container {
+            padding: 15px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            flex-grow: 1;
+            margin-top: 20px; 
+        }
+
+        .gallery-item {
+            background-color: white;
+            border-radius: 10px;
+            margin: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            transition: transform 0.3s;
+            width: 20%;
+            height: auto; 
+            box-sizing: border-box; 
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            border-bottom: 5px solid #512da8;
+        }
+
+        .gallery-item .description {
+            padding: 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="portfolio-section">
+        <div class="content">
+    <h1>WELCOME TO MY E-RESUME</h1>
+    <h4>
+        Welcome to my e-resume! Here, you will find a brief overview of my educational background, skills, experiences and co-curricular activities. I hope you enjoy exploring my profile.
+    </h4>
+
+        <div class="container">
+            <div class="gallery-item">
+                <video width="300" controls loop autoplay muted>
+                    <source src="img/welcome.mp4" type="video/mp4">
+                  </video>
+                <div class="description">enjoy ❤︎</div>
+             </div>
+        </div>
+</section>
+
+<footer>
+    &copy; 2025 My E-resume. All rights reserved.
+</footer>
+
+</body>
+</html>
+

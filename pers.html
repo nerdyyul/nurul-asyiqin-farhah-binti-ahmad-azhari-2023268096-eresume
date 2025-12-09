@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PERSONAL INFROMATION</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #D3E1EC;
+            color: #2c3e50;
+        }
+
+        .portfolio-section {
+            padding: 30px 20px;
+            text-align: center;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .section-title {
+            font-size: 40px;
+            background-color: #6b8fb6;
+            color: white;
+            padding: 10px 30px;
+            border-radius: 8px;
+            display: inline-block;
+            margin-bottom: 40px;
+        }
+
+        .profile-box {
+            width: 10%;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 80px;
+        }
+
+        .image-box img {
+            border-radius: 10px;
+            border: 4px solid #49657a;
+            width: 230px;
+            height: 230px;
+            object-fit: cover;
+        }
+
+        table {
+            width: 1000px;
+            margin-bottom: 20px;
+            border-collapse: collapse;
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        th {
+            background-color: #4f6f8c;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-size: 18px;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #dce3eb;
+            font-size: 16px;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        h2 {
+            margin-top: 60px;
+            font-size: 32px;
+            color: #2c3e50;
+        }
+
+        form {
+            width: 20%;
+            margin: auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            text-align: left;
+        }
+
+        input, textarea {
+            width: 95%;
+            padding: 10px;
+            margin: 10px 0 20px;
+            border-radius: 20px;
+            border: 1px solid #9cb3c6;
+        }
+
+        .btn-submit {
+            background-color: #4f6f8c;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn-submit:hover {
+            background-color: #3a536b;
+        }
+
+        .whatsapp-btn {
+            background-color: #25D366;
+            color: white;
+            padding: 9px 15px;
+            border-radius: 10px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        footer {
+            padding: 15px;
+            background-color: #39535d;
+            color: white;
+            text-align: center;
+            margin-top: 0px;
+        }
+    </style>
+</head>
+
+<body>
+    <section class="portfolio-section">
+
+        <h1 class="section-title">MY PERSONAL DETAILS</h1>
+
+      <div class="profile-box">
+
+    <div class="image-box">
+        <img src="img/id.jpeg" alt="ID Photo">
+
+        <h2 style="margin-top:30px; font-size:26px; text-align:center;">CONTACT ME</h2>
+
+        <form action="mailto:nurulahmadaz@gmail.com" method="get" enctype="text/plain" style="width:100%;">
+
+            <label>Email:</label>
+            <input type="email" name="emailsender" required>
+
+            <label>Phone:</label>
+            <input type="tel" name="tel" required>
+
+            <label>Message:</label>
+            <textarea rows="5" name="details"></textarea>
+
+            <button class="btn-submit" type="submit" style="width:100%;">Send Email</button>
+
+            <a class="whatsapp-btn" href="https://api.whatsapp.com/" target="_blank" style="width:90%; text-align:center;">
+                WhatsApp Me
+            </a>
+
+        </form>
+    </div>
+
+    <div class="info-box">
+        <table>
+            <tr><th colspan="2">PERSONAL INFORMATION</th></tr>
+            <tr><td>Name</td><td>Nurul Asyiqin Farhah binti Ahmad Azhari</td></tr>
+            <tr><td>Email Address</td><td>nurulahmadaz@gmail.com</td></tr>
+            <tr><td>Contact</td><td>01129571145</td></tr>
+            <tr><td>Address</td><td>No 10 Rumah Murah, Jalan Sri Behrang 8 35950 Behrang Stesen, Tanjong Malim, Perak</td></tr>
+            <tr><td>Course</td><td>Bachelor of Information Science (Hons.) Library Management (CDIM260)</td></tr>
+        </table>
+
+        <table>
+            <tr><th colspan="2">REFERENCE</th></tr>
+            <tr><td>Name</td><td>Dr. Noryana Binti
+Ahmad Khusaini</td></tr>
+	    <tr><td>Career</td><td>Lecturer (UiTM) </td></tr>
+            <tr><td>Phone Number</td><td>04-456 2448</td></tr>
+	    <tr><td>Email</td><td>noryana@uitm.edu.my</td></tr>
+        </table>
+
+	<button onclick="document.location='img/eresume.pdf'">Resume</button>
+<p>
+
+ <table>
+            <tr><th colspan="2">RESULT CGPA</th></tr>
+            <tr><td>Part 1</td><td>3.15</td></tr>
+	    <tr><td>Part 2</td><td>3.11</td></tr>
+            <tr><td>Part 3</td><td>3.25</td></tr>
+	    <tr><td>Part 4</td><td>3.34</td></tr>
+        </table>
+
+	<button onclick="document.location='img/transcript.pdf'">Mini Tanscript</button>
+
+    </div>
+</div>
+
+    </section>
+
+
+    <footer>
+        &copy; 2025 My E-Resume. All rights reserved.
+    </footer>
+</body>
+</html>
+
+
